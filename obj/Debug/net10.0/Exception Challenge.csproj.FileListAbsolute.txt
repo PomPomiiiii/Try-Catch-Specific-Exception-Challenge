@@ -1,0 +1,14 @@
+C:\Users\kiell\Desktop\Exception Challenge\bin\Debug\net10.0\Exception Challenge.exe
+C:\Users\kiell\Desktop\Exception Challenge\bin\Debug\net10.0\Exception Challenge.deps.json
+C:\Users\kiell\Desktop\Exception Challenge\bin\Debug\net10.0\Exception Challenge.runtimeconfig.json
+C:\Users\kiell\Desktop\Exception Challenge\bin\Debug\net10.0\Exception Challenge.dll
+C:\Users\kiell\Desktop\Exception Challenge\bin\Debug\net10.0\Exception Challenge.pdb
+C:\Users\kiell\Desktop\Exception Challenge\obj\Debug\net10.0\Exception Challenge.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiell\Desktop\Exception Challenge\obj\Debug\net10.0\Exception Challenge.AssemblyInfoInputs.cache
+C:\Users\kiell\Desktop\Exception Challenge\obj\Debug\net10.0\Exception Challenge.AssemblyInfo.cs
+C:\Users\kiell\Desktop\Exception Challenge\obj\Debug\net10.0\Exception Challenge.csproj.CoreCompileInputs.cache
+C:\Users\kiell\Desktop\Exception Challenge\obj\Debug\net10.0\Exception Challenge.dll
+C:\Users\kiell\Desktop\Exception Challenge\obj\Debug\net10.0\refint\Exception Challenge.dll
+C:\Users\kiell\Desktop\Exception Challenge\obj\Debug\net10.0\Exception Challenge.pdb
+C:\Users\kiell\Desktop\Exception Challenge\obj\Debug\net10.0\Exception Challenge.genruntimeconfig.cache
+C:\Users\kiell\Desktop\Exception Challenge\obj\Debug\net10.0\ref\Exception Challenge.dll
